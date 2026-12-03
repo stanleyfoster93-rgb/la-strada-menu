@@ -1910,7 +1910,8 @@
             "en": "Pork dishes",
             "ro": "Preparate din porc",
             "ru": "Блюда из свинины"
-          }
+          },
+          "image": "assets/images/9-2-steak-din-ceafa-de-porc.webp"
         },
         {
           "id": "9-3-costita-la-grill-cu-mujdei",
@@ -1935,7 +1936,8 @@
             "en": "Pork dishes",
             "ro": "Preparate din porc",
             "ru": "Блюда из свинины"
-          }
+          },
+          "image": "assets/images/9-3-costita-la-grill-cu-mujdei.webp"
         },
         {
           "id": "9-4-picior-ciolan-de-porc-cu-varza-murata",
@@ -5207,7 +5209,8 @@
             "en": "Beer snacks",
             "ro": "Gustări la bere",
             "ru": "Закуски к пиву"
-          }
+          },
+          "image": "assets/images/20-15-sudjuk.webp"
         },
         {
           "id": "20-16-basturma",

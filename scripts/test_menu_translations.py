@@ -63,11 +63,15 @@ class MenuTranslationTests(unittest.TestCase):
             "2-7-vitamin": "assets/images/2-7-vitamin.webp",
             "6-4-tigaie-cu-cartofi-carne-si-ou": "assets/images/6-4-tigaie-cu-cartofi-carne-si-ou.webp",
             "11-3-spaghetti-carbonara": "assets/images/11-3-spaghetti-carbonara.webp",
+            "9-2-steak-din-ceafa-de-porc": "assets/images/9-2-steak-din-ceafa-de-porc.webp",
+            "9-3-costita-la-grill-cu-mujdei": "assets/images/9-3-costita-la-grill-cu-mujdei.webp",
+            "20-15-sudjuk": "assets/images/20-15-sudjuk.webp",
         }.items():
             with self.subTest(item_id=item_id):
                 self.assertEqual(items[item_id]["image"], image)
                 self.assertTrue((ROOT / image).is_file())
         self.assertTrue((ROOT / "assets/images/pending/koryushka.webp").is_file())
+        self.assertTrue((ROOT / "assets/images/pending/Картофель с пармезаном.webp").is_file())
 
     def test_image_discovery_uses_item_id_as_filename(self):
         with tempfile.TemporaryDirectory() as temporary_directory:
