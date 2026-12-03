@@ -62,6 +62,7 @@ class MenuTranslationTests(unittest.TestCase):
             "13-5-cheese-burger-cu-carne-de-vita": "assets/images/13-5-cheese-burger-cu-carne-de-vita.webp",
             "2-7-vitamin": "assets/images/2-7-vitamin.webp",
             "6-4-tigaie-cu-cartofi-carne-si-ou": "assets/images/6-4-tigaie-cu-cartofi-carne-si-ou.webp",
+            "11-3-spaghetti-carbonara": "assets/images/11-3-spaghetti-carbonara.webp",
         }.items():
             with self.subTest(item_id=item_id):
                 self.assertEqual(items[item_id]["image"], image)
