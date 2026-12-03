@@ -549,7 +549,8 @@
             "en": "Salads",
             "ro": "Salate",
             "ru": "Салаты"
-          }
+          },
+          "image": "assets/images/2-9-salata-rustica-cu-couscous.webp"
         },
         {
           "id": "2-10-funcioasa-cu-carne-de-vita",
@@ -1683,7 +1684,8 @@
             "en": "Chicken dishes",
             "ro": "Preparate din pui",
             "ru": "Блюда из курицы"
-          }
+          },
+          "image": "assets/images/7-1-kebab-mix-plate.webp"
         },
         {
           "id": "7-2-steak-de-pui-la-gratar",
