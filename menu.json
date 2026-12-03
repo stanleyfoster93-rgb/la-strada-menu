@@ -660,7 +660,8 @@
             "en": "Soups & egg dishes",
             "ro": "Supe și bucate din ouă",
             "ru": "Супы и блюда из яиц"
-          }
+          },
+          "image": "assets/images/3-1-zeama.webp"
         },
         {
           "id": "3-2-supa-crema-de-pui-cu-ciuperci",
@@ -691,7 +692,8 @@
             "en": "Soups & egg dishes",
             "ro": "Supe și bucate din ouă",
             "ru": "Супы и блюда из яиц"
-          }
+          },
+          "image": "assets/images/3-2-supa-crema-de-pui-cu-ciuperci.webp"
         },
         {
           "id": "3-3-supa-crema-cu-cartof-si-ciuperci",
@@ -716,7 +718,8 @@
             "en": "Soups & egg dishes",
             "ro": "Supe și bucate din ouă",
             "ru": "Супы и блюда из яиц"
-          }
+          },
+          "image": "assets/images/3-3-supa-crema-cu-cartof-si-ciuperci.webp"
         },
         {
           "id": "3-4-supa-cu-perisoare",
@@ -778,7 +781,8 @@
             "en": "Soups & egg dishes",
             "ro": "Supe și bucate din ouă",
             "ru": "Супы и блюда из яиц"
-          }
+          },
+          "image": "assets/images/3-5-bors-cu-carne-de-porc.webp"
         },
         {
           "id": "3-6-bors-cu-fasole",
@@ -809,7 +813,8 @@
             "en": "Soups & egg dishes",
             "ro": "Supe și bucate din ouă",
             "ru": "Супы и блюда из яиц"
-          }
+          },
+          "image": "assets/images/3-6-bors-cu-fasole.webp"
         },
         {
           "id": "3-7-soleanca",
@@ -860,7 +865,8 @@
             "en": "Soups & egg dishes",
             "ro": "Supe și bucate din ouă",
             "ru": "Супы и блюда из яиц"
-          }
+          },
+          "image": "assets/images/3-8-supa-de-mazare-cu-bacon.webp"
         },
         {
           "id": "3-9-supa-de-mazare",
@@ -885,7 +891,8 @@
             "en": "Soups & egg dishes",
             "ro": "Supe și bucate din ouă",
             "ru": "Супы и блюда из яиц"
-          }
+          },
+          "image": "assets/images/3-9-supa-de-mazare.webp"
         },
         {
           "id": "3-10-shakshouka",

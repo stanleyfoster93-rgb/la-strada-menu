@@ -45,11 +45,17 @@ class MenuTranslationTests(unittest.TestCase):
             "1-1-gustare-haiduc": "assets/images/1-1-gustare-haiduc.webp",
             "10-1-piure-de-cartofi": "assets/images/10-1-piure-de-cartofi.webp",
             "4-7-vita-si-porc": "assets/images/4-7-vita-si-porc.webp",
+            "3-1-zeama": "assets/images/3-1-zeama.webp",
+            "3-2-supa-crema-de-pui-cu-ciuperci": "assets/images/3-2-supa-crema-de-pui-cu-ciuperci.webp",
+            "3-3-supa-crema-cu-cartof-si-ciuperci": "assets/images/3-3-supa-crema-cu-cartof-si-ciuperci.webp",
+            "3-5-bors-cu-carne-de-porc": "assets/images/3-5-bors-cu-carne-de-porc.webp",
+            "3-6-bors-cu-fasole": "assets/images/3-6-bors-cu-fasole.webp",
+            "3-8-supa-de-mazare-cu-bacon": "assets/images/3-8-supa-de-mazare-cu-bacon.webp",
+            "3-9-supa-de-mazare": "assets/images/3-9-supa-de-mazare.webp",
         }.items():
             with self.subTest(item_id=item_id):
                 self.assertEqual(items[item_id]["image"], image)
                 self.assertTrue((ROOT / image).is_file())
-        self.assertNotIn("image", items["3-1-zeama"])
         self.assertTrue((ROOT / "assets/images/pending/koryushka.webp").is_file())
 
     def test_image_discovery_uses_item_id_as_filename(self):
