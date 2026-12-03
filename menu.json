@@ -483,7 +483,8 @@
             "en": "Salads",
             "ro": "Salate",
             "ru": "Салаты"
-          }
+          },
+          "image": "assets/images/2-7-vitamin.webp"
         },
         {
           "id": "2-8-greceasca",
@@ -1625,7 +1626,8 @@
             "en": "Skillet dishes",
             "ro": "Preparate la tigaie",
             "ru": "Блюда на сковороде"
-          }
+          },
+          "image": "assets/images/6-4-tigaie-cu-cartofi-carne-si-ou.webp"
         },
         {
           "id": "6-5-carne-de-vita-cu-legume-in-sos-picant",

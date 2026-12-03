@@ -60,6 +60,8 @@ class MenuTranslationTests(unittest.TestCase):
             "13-3-cu-carne-de-pui": "assets/images/13-3-cu-carne-de-pui.webp",
             "13-4-cheese-burger-cu-carne-de-pui": "assets/images/13-4-cheese-burger-cu-carne-de-pui.webp",
             "13-5-cheese-burger-cu-carne-de-vita": "assets/images/13-5-cheese-burger-cu-carne-de-vita.webp",
+            "2-7-vitamin": "assets/images/2-7-vitamin.webp",
+            "6-4-tigaie-cu-cartofi-carne-si-ou": "assets/images/6-4-tigaie-cu-cartofi-carne-si-ou.webp",
         }.items():
             with self.subTest(item_id=item_id):
                 self.assertEqual(items[item_id]["image"], image)
