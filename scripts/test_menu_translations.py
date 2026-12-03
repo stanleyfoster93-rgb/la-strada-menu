@@ -66,6 +66,8 @@ class MenuTranslationTests(unittest.TestCase):
             "9-2-steak-din-ceafa-de-porc": "assets/images/9-2-steak-din-ceafa-de-porc.webp",
             "9-3-costita-la-grill-cu-mujdei": "assets/images/9-3-costita-la-grill-cu-mujdei.webp",
             "20-15-sudjuk": "assets/images/20-15-sudjuk.webp",
+            "10-4-mamaliga-cu-branza": "assets/images/10-4-mamaliga-cu-branza.webp",
+            "10-8-legume-la-gratar": "assets/images/10-8-legume-la-gratar.webp",
         }.items():
             with self.subTest(item_id=item_id):
                 self.assertEqual(items[item_id]["image"], image)

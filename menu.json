@@ -2116,7 +2116,8 @@
             "en": "Side dishes",
             "ro": "Garnituri",
             "ru": "Гарниры"
-          }
+          },
+          "image": "assets/images/10-4-mamaliga-cu-branza.webp"
         },
         {
           "id": "10-5-orez-cu-legume",
@@ -2216,7 +2217,8 @@
             "en": "Side dishes",
             "ro": "Garnituri",
             "ru": "Гарниры"
-          }
+          },
+          "image": "assets/images/10-8-legume-la-gratar.webp"
         },
         {
           "id": "15-1-ketchup",
