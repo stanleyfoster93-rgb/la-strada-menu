@@ -28,6 +28,17 @@ class MenuTranslationTests(unittest.TestCase):
         self.assertEqual(translate("Captain Morgan Spiced Gold", "ru"), "Captain Morgan Spiced Gold")
         self.assertEqual(translate("Gold", "ru"), "Золотая текила")
 
+    def test_retropina_pane_names(self):
+        data = json.loads((ROOT / "menu.json").read_text(encoding="utf-8"))
+        items = {item["id"]: item for category in data["categories"] for item in category["items"]}
+        item = items["20-19-retropina-pane"]
+        self.assertEqual(item["name"], {
+            "ro": "Retropina Pane",
+            "en": "Fried Smelt",
+            "ru": "Корюшка Фри",
+        })
+        self.assertNotIn("badge", item)
+
     def test_frozen_fruit_and_cocoa_butter_are_not_milk(self):
         infer = MENU["infer_allergens"]
         self.assertEqual(infer("Vișină înghețată, unt de cacao."), MENU["ALLERGEN_STATUS"]["none"])

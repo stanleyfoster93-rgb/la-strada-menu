@@ -5,7 +5,7 @@ Monedă: lei / MDL
 Scop: transcriere preliminară pentru pregătirea meniului digital. Denumirile și descrierile sunt păstrate în română, așa cum apar în imagini. Cantitățile și prețurile au fost citite vizual; vă rugăm să verificați cu meniul original înainte de publicare.
 
 OBSERVAȚII IMPORTANTE
-- Unele elemente din capturi sunt mici, parțial neclare sau acoperite de interfața Instagram. În special, denumirea „Retroping pane” trebuie verificată.
+- Unele elemente din capturi sunt mici, parțial neclare sau acoperite de interfața Instagram.
 - Simbolurile pentru alergeni/diete sunt vizibile, dar legenda lor nu apare în capturi; nu le-am interpretat.
 - Pentru „Coca-Cola, Fanta, Sprite, Schweppes”, captura pare să indice 0,25 l / 25 lei pentru grupul de băuturi, dar aspectul rândurilor nu este complet clar.
 - Pentru articolul „Gogoase cu vișină”, cantitatea pare să fie „160/10 gr”; verificați formatul.
@@ -266,7 +266,7 @@ Gustări la bere:
 - Basturma — 50 gr — 80 lei.
 - Platou la bere la friteuză — 500 gr — 270 lei. Degețele de pui pane, cartofi pai, inele de ceapă, cartofi bile, sos tartar, ketchup.
 - Degețele de pui pane — 200 gr — 90 lei. Piept de pui, făină de grâu, ou, pesmeți măcinați, sos tar-tar.
-- Retroping pane — 160 gr — 80 lei (denumirea exactă de verificat). Retropina, făină de grâu, sos de soia.
+- Retropina Pane — 160 gr — 80 lei. Retropina, făină de grâu, sos de soia.
 - Urechi de porc la friteuză — 150 gr — 70 lei. Urechi de porc, sos de soia, condimente.
 - Urechi de porc picante — 150 gr — 75 lei. Urechi de porc, sos de soia, sos oyster, condimente, usturoi, morcov coreean.
 - Creveți pane — 250 gr — 210 lei. Creveți, făină de grâu, ou, pesmeți măcinați, sos picant.

@@ -143,7 +143,7 @@ NAME_PHRASES = {
         "ciocolată fierbinte": "Hot chocolate",
         "fruit limonadă": "Fruit lemonade",
         "glintwein": "Mulled wine",
-        "retroping pane": "Breaded Retroping",
+        "retropina pane": "Fried Smelt",
         "arahide": "Peanuts",
         "pesmeți": "Croutons",
         "caldă „la strada”": "Warm La Strada salad",
@@ -202,7 +202,7 @@ NAME_PHRASES = {
         "ciocolată fierbinte": "Горячий шоколад",
         "fruit limonadă": "Фруктовый лимонад",
         "glintwein": "Глинтвейн",
-        "retroping pane": "Ретропинг в панировке",
+        "retropina pane": "Корюшка Фри",
         "arahide": "Арахис",
         "pesmeți": "Сухарики",
         "caldă „la strada”": "Тёплый салат «Ла Страда»",
@@ -936,8 +936,6 @@ def parse_item(line, section_number, subgroup, index):
         }
     else:
         item["section"] = SOURCE_SECTION_NAMES[section_number]
-    if "Retroping pane" in name:
-        item["badge"] = {"en": "Name to verify", "ro": "Denumire de verificat", "ru": "Название уточняется"}
     if uncertain:
         item["badge"] = {
             "en": "Details to verify",

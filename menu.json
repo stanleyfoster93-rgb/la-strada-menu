@@ -5300,17 +5300,17 @@
           }
         },
         {
-          "id": "20-19-retroping-pane",
+          "id": "20-19-retropina-pane",
           "name": {
-            "ro": "Retroping pane",
-            "en": "Breaded Retroping",
-            "ru": "Ретропинг в панировке"
+            "ro": "Retropina Pane",
+            "en": "Fried Smelt",
+            "ru": "Корюшка Фри"
           },
           "portion": "160 gr",
           "price": "80",
           "description": {
             "en": "Retropina, wheat flour, soy sauce.",
-            "ro": " Retropina, făină de grâu, sos de soia.",
+            "ro": "Retropina, făină de grâu, sos de soia.",
             "ru": "Retropina, пшеничная мука, соевый соус."
           },
           "allergens": {
@@ -5331,11 +5331,6 @@
             "en": "Beer snacks",
             "ro": "Gustări la bere",
             "ru": "Закуски к пиву"
-          },
-          "badge": {
-            "en": "Details to verify",
-            "ro": "Detalii de verificat",
-            "ru": "Данные требуют проверки"
           }
         },
         {
