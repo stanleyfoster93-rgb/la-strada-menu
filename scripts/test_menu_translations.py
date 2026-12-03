@@ -55,6 +55,11 @@ class MenuTranslationTests(unittest.TestCase):
             "3-9-supa-de-mazare": "assets/images/3-9-supa-de-mazare.webp",
             "7-5-tocana-de-pui-cu-mamaliga": "assets/images/7-5-tocana-de-pui-cu-mamaliga.webp",
             "8-2-tocana-de-vita-cu-mamaliga": "assets/images/8-2-tocana-de-vita-cu-mamaliga.webp",
+            "13-1-vegetarian": "assets/images/13-1-vegetarian.webp",
+            "13-2-cu-carne-de-vita": "assets/images/13-2-cu-carne-de-vita.webp",
+            "13-3-cu-carne-de-pui": "assets/images/13-3-cu-carne-de-pui.webp",
+            "13-4-cheese-burger-cu-carne-de-pui": "assets/images/13-4-cheese-burger-cu-carne-de-pui.webp",
+            "13-5-cheese-burger-cu-carne-de-vita": "assets/images/13-5-cheese-burger-cu-carne-de-vita.webp",
         }.items():
             with self.subTest(item_id=item_id):
                 self.assertEqual(items[item_id]["image"], image)
