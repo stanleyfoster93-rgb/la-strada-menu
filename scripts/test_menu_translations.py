@@ -52,6 +52,8 @@ class MenuTranslationTests(unittest.TestCase):
             "3-6-bors-cu-fasole": "assets/images/3-6-bors-cu-fasole.webp",
             "3-8-supa-de-mazare-cu-bacon": "assets/images/3-8-supa-de-mazare-cu-bacon.webp",
             "3-9-supa-de-mazare": "assets/images/3-9-supa-de-mazare.webp",
+            "7-5-tocana-de-pui-cu-mamaliga": "assets/images/7-5-tocana-de-pui-cu-mamaliga.webp",
+            "8-2-tocana-de-vita-cu-mamaliga": "assets/images/8-2-tocana-de-vita-cu-mamaliga.webp",
         }.items():
             with self.subTest(item_id=item_id):
                 self.assertEqual(items[item_id]["image"], image)

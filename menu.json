@@ -1792,7 +1792,8 @@
             "en": "Chicken dishes",
             "ro": "Preparate din pui",
             "ru": "Блюда из курицы"
-          }
+          },
+          "image": "assets/images/7-5-tocana-de-pui-cu-mamaliga.webp"
         },
         {
           "id": "8-1-steak-de-vita",
@@ -1848,7 +1849,8 @@
             "en": "Beef dishes",
             "ro": "Preparate din vită",
             "ru": "Блюда из говядины"
-          }
+          },
+          "image": "assets/images/8-2-tocana-de-vita-cu-mamaliga.webp"
         },
         {
           "id": "9-1-tocana-de-porc-cu-mamaliga",
