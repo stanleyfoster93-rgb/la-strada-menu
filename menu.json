@@ -1312,7 +1312,8 @@
             "en": "Khachapuri",
             "ro": "Khachapuri",
             "ru": "Хачапури"
-          }
+          },
+          "image": "assets/images/4-9-cartofi.webp"
         },
         {
           "id": "4-10-cu-cartofi-si-ciuperci",
@@ -1343,7 +1344,8 @@
             "en": "Pancakes",
             "ro": "Clătite",
             "ru": "Блины"
-          }
+          },
+          "image": "assets/images/4-10-cu-cartofi-si-ciuperci.webp"
         },
         {
           "id": "4-11-cu-pui-in-sos-de-frisca",
@@ -1537,7 +1539,8 @@
             "en": "Skillet dishes",
             "ro": "Preparate la tigaie",
             "ru": "Блюда на сковороде"
-          }
+          },
+          "image": "assets/images/6-1-piept-de-pui-cu-legume-in-sos-picant.webp"
         },
         {
           "id": "6-2-pui-a-la-italia-cu-ciuperci",
@@ -1741,7 +1744,8 @@
             "en": "Chicken dishes",
             "ro": "Preparate din pui",
             "ru": "Блюда из курицы"
-          }
+          },
+          "image": "assets/images/7-3-piept-de-pui-cu-cartof-in-ulcica.webp"
         },
         {
           "id": "7-4-frigarui-de-pui",
@@ -2995,7 +2999,8 @@
             "en": "Pizza",
             "ro": "Pizza",
             "ru": "Пицца"
-          }
+          },
+          "image": "assets/images/12-5-cu-sunca-si-masline.webp"
         },
         {
           "id": "12-6-cu-sunca-si-vinete",
