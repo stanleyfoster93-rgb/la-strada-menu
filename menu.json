@@ -3598,7 +3598,8 @@
             "en": "Desserts",
             "ro": "Deserturi",
             "ru": "Десерты"
-          }
+          },
+          "image": "assets/images/14-3-cheesecake.webp"
         },
         {
           "id": "14-4-tiramisu",
@@ -3774,7 +3775,8 @@
             "en": "Desserts",
             "ro": "Deserturi",
             "ru": "Десерты"
-          }
+          },
+          "image": "assets/images/14-8-clatite-cu-branza-si-stafide.webp"
         },
         {
           "id": "14-9-mar-copt-cu-miez-de-nuca",
