@@ -18,6 +18,7 @@ PLACINTA_NAMES_RU = {
     5: "С вишней",
     6: "С яблоком / тыквой",
 }
+PLACINTA_IMAGE = "assets/images/4-9-cartofi.webp"
 
 SOURCE_SECTION_NAMES = {
     1: {"en": "Cold starters", "ro": "Gustări reci", "ru": "Холодные закуски"},
@@ -962,6 +963,12 @@ def attach_images(items, image_directory=IMAGE_DIRECTORY, root=ROOT):
             raise ValueError(f"Multiple images found for menu item: {path.stem}")
         seen.add(path.stem)
         items_by_id[path.stem]["image"] = path.relative_to(root).as_posix()
+
+    for placinta_number in range(1, 7):
+        placinta_id = f"4-{placinta_number}-"
+        for item_id, item in items_by_id.items():
+            if item_id.startswith(placinta_id):
+                item["image"] = PLACINTA_IMAGE
 
 
 def main():
