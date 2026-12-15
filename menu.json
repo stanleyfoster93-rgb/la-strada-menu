@@ -1281,7 +1281,8 @@
             "en": "Khachapuri",
             "ro": "Khachapuri",
             "ru": "Хачапури"
-          }
+          },
+          "image": "assets/images/4-7-vita-si-porc.webp"
         },
         {
           "id": "4-9-cartofi",
@@ -1319,7 +1320,7 @@
             "ro": "Khachapuri",
             "ru": "Хачапури"
           },
-          "image": "assets/images/4-9-cartofi.webp"
+          "image": "assets/images/4-7-vita-si-porc.webp"
         },
         {
           "id": "4-10-cu-cartofi-si-ciuperci",

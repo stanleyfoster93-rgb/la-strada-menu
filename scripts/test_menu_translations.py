@@ -58,6 +58,8 @@ class MenuTranslationTests(unittest.TestCase):
             "1-1-gustare-haiduc": "assets/images/1-1-gustare-haiduc.webp",
             "10-1-piure-de-cartofi": "assets/images/10-1-piure-de-cartofi.webp",
             "4-7-vita-si-porc": "assets/images/4-7-vita-si-porc.webp",
+            "4-8-branza": "assets/images/4-7-vita-si-porc.webp",
+            "4-9-cartofi": "assets/images/4-7-vita-si-porc.webp",
             "3-1-zeama": "assets/images/3-1-zeama.webp",
             "3-2-supa-crema-de-pui-cu-ciuperci": "assets/images/3-2-supa-crema-de-pui-cu-ciuperci.webp",
             "3-3-supa-crema-cu-cartof-si-ciuperci": "assets/images/3-3-supa-crema-cu-cartof-si-ciuperci.webp",

@@ -19,6 +19,7 @@ PLACINTA_NAMES_RU = {
     6: "С яблоком / тыквой",
 }
 PLACINTA_IMAGE = "assets/images/4-9-cartofi.webp"
+KHACHAPURI_IMAGE = "assets/images/4-7-vita-si-porc.webp"
 
 SOURCE_SECTION_NAMES = {
     1: {"en": "Cold starters", "ro": "Gustări reci", "ru": "Холодные закуски"},
@@ -969,6 +970,10 @@ def attach_images(items, image_directory=IMAGE_DIRECTORY, root=ROOT):
         for item_id, item in items_by_id.items():
             if item_id.startswith(placinta_id):
                 item["image"] = PLACINTA_IMAGE
+
+    for item in items:
+        if item.get("section", {}).get("en") == "Khachapuri":
+            item["image"] = KHACHAPURI_IMAGE
 
 
 def main():
