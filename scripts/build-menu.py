@@ -20,6 +20,12 @@ PLACINTA_NAMES_RU = {
 }
 PLACINTA_IMAGE = "assets/images/4-9-cartofi.webp"
 KHACHAPURI_IMAGE = "assets/images/4-7-vita-si-porc.webp"
+IMAGE_ALIASES = {
+    "кетчуп": "15-1-ketchup",
+    "майонез": "15-2-maioneza",
+    "тартар": "15-3-sos-tartar",
+    "горчица": "15-4-mustar",
+}
 
 SOURCE_SECTION_NAMES = {
     1: {"en": "Cold starters", "ro": "Gustări reci", "ru": "Холодные закуски"},
@@ -958,12 +964,13 @@ def attach_images(items, image_directory=IMAGE_DIRECTORY, root=ROOT):
             continue
         if not path.is_file() or path.suffix.casefold() not in IMAGE_EXTENSIONS:
             raise ValueError(f"Unsupported file in dish image directory: {path.name}")
-        if path.stem not in items_by_id:
+        item_id = IMAGE_ALIASES.get(path.stem, path.stem)
+        if item_id not in items_by_id:
             raise ValueError(f"Image filename must match a menu item ID: {path.name}")
-        if path.stem in seen:
-            raise ValueError(f"Multiple images found for menu item: {path.stem}")
-        seen.add(path.stem)
-        items_by_id[path.stem]["image"] = path.relative_to(root).as_posix()
+        if item_id in seen:
+            raise ValueError(f"Multiple images found for menu item: {item_id}")
+        seen.add(item_id)
+        items_by_id[item_id]["image"] = path.relative_to(root).as_posix()
 
     for placinta_number in range(1, 7):
         placinta_id = f"4-{placinta_number}-"

@@ -387,7 +387,8 @@
             "en": "Salads",
             "ro": "Salate",
             "ru": "Салаты"
-          }
+          },
+          "image": "assets/images/2-4-caesar-cu-pui.webp"
         },
         {
           "id": "2-5-caesar-cu-bacon",
@@ -2252,7 +2253,8 @@
             "en": "Sauces / toppings",
             "ro": "Sosuri / toppinguri",
             "ru": "Соусы / топпинги"
-          }
+          },
+          "image": "assets/images/кетчуп.webp"
         },
         {
           "id": "15-2-maioneza",
@@ -2272,7 +2274,8 @@
             "en": "Sauces / toppings",
             "ro": "Sosuri / toppinguri",
             "ru": "Соусы / топпинги"
-          }
+          },
+          "image": "assets/images/майонез.webp"
         },
         {
           "id": "15-3-sos-tartar",
@@ -2292,7 +2295,8 @@
             "en": "Sauces / toppings",
             "ro": "Sosuri / toppinguri",
             "ru": "Соусы / топпинги"
-          }
+          },
+          "image": "assets/images/тартар.webp"
         },
         {
           "id": "15-4-mustar",
@@ -2312,7 +2316,8 @@
             "en": "Sauces / toppings",
             "ro": "Sosuri / toppinguri",
             "ru": "Соусы / топпинги"
-          }
+          },
+          "image": "assets/images/горчица.webp"
         },
         {
           "id": "15-5-adjica",
