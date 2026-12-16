@@ -4264,7 +4264,8 @@
             "en": "Non-alcoholic cocktails",
             "ro": "Cocktailuri nealcoolice",
             "ru": "Безалкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Mojito.webp"
         },
         {
           "id": "17-2-sangria",
@@ -4289,7 +4290,8 @@
             "en": "Non-alcoholic cocktails",
             "ro": "Cocktailuri nealcoolice",
             "ru": "Безалкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Sangria.webp"
         },
         {
           "id": "17-3-pina-colada",
@@ -4340,7 +4342,8 @@
             "en": "Non-alcoholic cocktails",
             "ro": "Cocktailuri nealcoolice",
             "ru": "Безалкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Ice Tea.webp"
         },
         {
           "id": "17-5-fruit-limonada",
@@ -4360,7 +4363,8 @@
             "en": "Non-alcoholic cocktails",
             "ro": "Cocktailuri nealcoolice",
             "ru": "Безалкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Lemonada.webp"
         },
         {
           "id": "17-6-fruit-shake",
@@ -4411,7 +4415,8 @@
             "en": "Non-alcoholic cocktails",
             "ro": "Cocktailuri nealcoolice",
             "ru": "Безалкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Cream Soda.webp"
         },
         {
           "id": "17-8-coffee-frappe",
@@ -4451,7 +4456,8 @@
             "en": "Non-alcoholic cocktails",
             "ro": "Cocktailuri nealcoolice",
             "ru": "Безалкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Pure Passion.webp"
         },
         {
           "id": "17-10-bumblebee",
@@ -4471,7 +4477,8 @@
             "en": "Non-alcoholic cocktails",
             "ro": "Cocktailuri nealcoolice",
             "ru": "Безалкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Bumble Bee.webp"
         },
         {
           "id": "19-1-aperol-spritz",
@@ -4496,7 +4503,8 @@
             "en": "Alcoholic cocktails",
             "ro": "Cocktailuri alcoolice",
             "ru": "Алкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Aperol Spritz.webp"
         },
         {
           "id": "19-2-mojito",
@@ -4521,7 +4529,8 @@
             "en": "Alcoholic cocktails",
             "ro": "Cocktailuri alcoolice",
             "ru": "Алкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Mojito.webp"
         },
         {
           "id": "19-3-sangria",
@@ -4546,7 +4555,8 @@
             "en": "Alcoholic cocktails",
             "ro": "Cocktailuri alcoolice",
             "ru": "Алкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Sangria.webp"
         },
         {
           "id": "19-4-margarita",
@@ -4596,7 +4606,8 @@
             "en": "Alcoholic cocktails",
             "ro": "Cocktailuri alcoolice",
             "ru": "Алкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Cuba Libre.webp"
         },
         {
           "id": "19-6-pina-colada",
@@ -4696,7 +4707,8 @@
             "en": "Alcoholic cocktails",
             "ro": "Cocktailuri alcoolice",
             "ru": "Алкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Paradise.webp"
         },
         {
           "id": "19-10-bmw",
@@ -4771,7 +4783,8 @@
             "en": "Alcoholic cocktails",
             "ro": "Cocktailuri alcoolice",
             "ru": "Алкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Sweet Hugo.webp"
         },
         {
           "id": "19-13-sex-on-the-beach",
@@ -4821,7 +4834,8 @@
             "en": "Alcoholic cocktails",
             "ro": "Cocktailuri alcoolice",
             "ru": "Алкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Long Island Iced Tea.webp"
         },
         {
           "id": "19-15-gin-tonic",
@@ -4871,7 +4885,8 @@
             "en": "Alcoholic cocktails",
             "ro": "Cocktailuri alcoolice",
             "ru": "Алкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Martini Fiero Tonic.webp"
         },
         {
           "id": "19-17-cosmopolitan",
@@ -4896,7 +4911,8 @@
             "en": "Alcoholic cocktails",
             "ro": "Cocktailuri alcoolice",
             "ru": "Алкогольные коктейли"
-          }
+          },
+          "image": "assets/images/Cosmopolitan.webp"
         }
       ]
     },

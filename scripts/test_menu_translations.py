@@ -90,6 +90,22 @@ class MenuTranslationTests(unittest.TestCase):
             "10-8-legume-la-gratar": "assets/images/10-8-legume-la-gratar.webp",
             "2-9-salata-rustica-cu-couscous": "assets/images/2-9-salata-rustica-cu-couscous.webp",
             "7-1-kebab-mix-plate": "assets/images/7-1-kebab-mix-plate.webp",
+            "17-1-mojito": "assets/images/Mojito.webp",
+            "19-2-mojito": "assets/images/Mojito.webp",
+            "17-2-sangria": "assets/images/Sangria.webp",
+            "19-3-sangria": "assets/images/Sangria.webp",
+            "17-4-ice-tea": "assets/images/Ice Tea.webp",
+            "17-5-fruit-limonada": "assets/images/Lemonada.webp",
+            "17-7-cream-soda": "assets/images/Cream Soda.webp",
+            "17-9-pure-passion": "assets/images/Pure Passion.webp",
+            "17-10-bumblebee": "assets/images/Bumble Bee.webp",
+            "19-1-aperol-spritz": "assets/images/Aperol Spritz.webp",
+            "19-5-cuba-libre": "assets/images/Cuba Libre.webp",
+            "19-9-paradise": "assets/images/Paradise.webp",
+            "19-12-sweet-hugo": "assets/images/Sweet Hugo.webp",
+            "19-14-long-island-ice-tea": "assets/images/Long Island Iced Tea.webp",
+            "19-16-martini-fiero-tonic": "assets/images/Martini Fiero Tonic.webp",
+            "19-17-cosmopolitan": "assets/images/Cosmopolitan.webp",
         }.items():
             with self.subTest(item_id=item_id):
                 self.assertEqual(items[item_id]["image"], image)
@@ -107,6 +123,18 @@ class MenuTranslationTests(unittest.TestCase):
             MENU["attach_images"](items, directory, Path(temporary_directory))
 
             self.assertEqual(items[0]["image"], "assets/images/3-7-soleanca.jpg")
+
+    def test_image_discovery_supports_aliases_for_multiple_items(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            directory = Path(temporary_directory) / "assets" / "images"
+            directory.mkdir(parents=True)
+            (directory / "Mojito.webp").touch()
+            items = [{"id": "17-1-mojito"}, {"id": "19-2-mojito"}]
+
+            MENU["attach_images"](items, directory, Path(temporary_directory))
+
+            self.assertEqual(items[0]["image"], "assets/images/Mojito.webp")
+            self.assertEqual(items[1]["image"], "assets/images/Mojito.webp")
 
     def test_image_discovery_rejects_unknown_item_ids(self):
         with tempfile.TemporaryDirectory() as temporary_directory:

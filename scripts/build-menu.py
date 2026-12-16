@@ -25,6 +25,20 @@ IMAGE_ALIASES = {
     "майонез": "15-2-maioneza",
     "тартар": "15-3-sos-tartar",
     "горчица": "15-4-mustar",
+    "Aperol Spritz": "19-1-aperol-spritz",
+    "Bumble Bee": "17-10-bumblebee",
+    "Cosmopolitan": "19-17-cosmopolitan",
+    "Cream Soda": "17-7-cream-soda",
+    "Cuba Libre": "19-5-cuba-libre",
+    "Ice Tea": "17-4-ice-tea",
+    "Lemonada": "17-5-fruit-limonada",
+    "Long Island Iced Tea": "19-14-long-island-ice-tea",
+    "Martini Fiero Tonic": "19-16-martini-fiero-tonic",
+    "Mojito": ("17-1-mojito", "19-2-mojito"),
+    "Paradise": "19-9-paradise",
+    "Pure Passion": "17-9-pure-passion",
+    "Sangria": ("17-2-sangria", "19-3-sangria"),
+    "Sweet Hugo": "19-12-sweet-hugo",
 }
 
 SOURCE_SECTION_NAMES = {
@@ -964,13 +978,16 @@ def attach_images(items, image_directory=IMAGE_DIRECTORY, root=ROOT):
             continue
         if not path.is_file() or path.suffix.casefold() not in IMAGE_EXTENSIONS:
             raise ValueError(f"Unsupported file in dish image directory: {path.name}")
-        item_id = IMAGE_ALIASES.get(path.stem, path.stem)
-        if item_id not in items_by_id:
-            raise ValueError(f"Image filename must match a menu item ID: {path.name}")
-        if item_id in seen:
-            raise ValueError(f"Multiple images found for menu item: {item_id}")
-        seen.add(item_id)
-        items_by_id[item_id]["image"] = path.relative_to(root).as_posix()
+        item_ids = IMAGE_ALIASES.get(path.stem, path.stem)
+        if isinstance(item_ids, str):
+            item_ids = (item_ids,)
+        for item_id in item_ids:
+            if item_id not in items_by_id:
+                raise ValueError(f"Image filename must match a menu item ID: {path.name}")
+            if item_id in seen:
+                raise ValueError(f"Multiple images found for menu item: {item_id}")
+            seen.add(item_id)
+            items_by_id[item_id]["image"] = path.relative_to(root).as_posix()
 
     for placinta_number in range(1, 7):
         placinta_id = f"4-{placinta_number}-"
